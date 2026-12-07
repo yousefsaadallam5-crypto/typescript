@@ -1,0 +1,16 @@
+{
+  "name": "assignment-14-notes-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript OOP Assignment 14 - Simple Notes Management System",
+  "scripts": {
+    "start": "tsx src/main.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
